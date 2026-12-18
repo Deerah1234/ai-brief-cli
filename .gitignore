@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Environment variables (API keys)
+.env
+.env.local
+.env.*.local
+
+# Compiled TypeScript files
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Operating system files
+.DS_Store
+Thumbs.db
